@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenGrid Project</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; background: #f9fcff; color: #222; }
+    h1, h2 { color: #004080; }
+    .card { background: #fff; padding: 20px; margin: 20px 0; border-radius: 10px; box-shadow: 0 3px 6px rgba(0,0,0,0.1); }
+    ul { line-height: 1.7; }
+  </style>
+</head>
+<body>
+
+  <h1>⚡ GreenGrid: Energy Grid Usage Forecasting Using Big Data</h1>
+  <p><em>Capstone Project</em></p>
+
+  <div class="card">
+    <h2>Introduction</h2>
+    <p>
+      GreenGrid is a Big Data system designed to forecast electricity usage
+      and detect overloads in real time. By using smart meter data, Hadoop, Spark,
+      and Stream Analytics, the project helps utility companies improve grid
+      stability and prevent blackouts.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Aim</h2>
+    <ul>
+      <li>Forecast power usage with ≤8% error</li>
+      <li>Detect overloads within 5 seconds</li>
+      <li>Improve load balancing and prevent blackouts</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Objectives</h2>
+    <ul>
+      <li>Collect real-time smart meter and sensor data</li>
+      <li>Process large datasets with Hadoop and Spark</li>
+      <li>Provide dashboards for monitoring usage</li>
+      <li>Trigger alerts during overload conditions</li>
+      <li>Support renewable energy integration</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Architecture</h2>
+    <p>[Insert your architecture diagram image here]</p>
+  </div>
+
+  <div class="card">
+    <h2>Outcomes</h2>
+    <ul>
+      <li>Forecast accuracy within 8%</li>
+      <li>Alerts triggered in under 5 seconds</li>
+      <li>Improved decision-making for grid operators</li>
+      <li>Supports smart city energy needs</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Conclusion</h2>
+    <ul>
+      <li>GreenGrid makes energy forecasting simpler and faster</li>
+      <li>Helps prevent power cuts and overloads</li>
+      <li>Improves efficiency and saves resources</li>
+      <li>Prepares the way for smarter cities</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>References</h2>
+    <ul>
+      <li>IEEE Smart Grid Research</li>
+      <li>Springer Big Data in Energy Systems</li>
+      <li>Elsevier Real-Time Smart Grid Monitoring</li>
+    </ul>
+  </div>
+
+  <footer style="text-align:center; margin-top:50px;">
+    <p>© 2025 GreenGrid Project</p>
+  </footer>
+
+</body>
+</html>
